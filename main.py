@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Error: 0 tests ran, 47 skipped “temporarily”, 1,204 commits ago. Unskip before prod runs them."
+ENTRY = "Error: build green. 47 tests skipped “temporarily” at commit 1,204. Run them before prod does."
 
 def main() -> None:
     # The sealed gate wants UTF-8 text of 1..200 chars, not blank; fail loudly, never write junk.
