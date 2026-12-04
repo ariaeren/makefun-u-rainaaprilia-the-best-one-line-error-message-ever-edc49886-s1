@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "FATAL: 0 passed, 47 skipped, 1 shipped — pager: you, 3 a.m."
+ENTRY = 'FATAL: 0 passed, 47 skipped, "it\'s flaky" — pager: you, 3 a.m.'
 
 def main() -> None:
     # The sealed gate wants UTF-8 text of 1..200 chars, not blank; fail loudly, never write junk.
