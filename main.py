@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "FATAL: 0 passed, 47 skipped, “it’s flaky” — pager: you, 3 a.m."
+ENTRY = "Error: 0 tests ran, 47 skipped “temporarily”, 1,204 commits ago. Unskip before prod runs them."
 
 def main() -> None:
     # The sealed gate wants UTF-8 text of 1..200 chars, not blank; fail loudly, never write junk.
